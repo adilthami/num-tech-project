@@ -5,7 +5,7 @@
 
 ---
 
-This repository contains the code for our project on the numerical integration of the barotropic vorticity equation (BVE) on a doubly periodic domain:
+This repository contains the code for our project on the numerical integration of the barotropic vorticity equation (BVE):
 
 $$
 \frac{\partial \zeta}{\partial t} + \mathbf{u}\nabla\zeta = 0
