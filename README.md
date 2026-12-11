@@ -22,14 +22,14 @@ The baseline model was provided by Dr. Daan Degrauwe: <https://github.com/ddegra
 | File | Description |
 |---|---|
 | `barovort.ipynb` | Development notebook. It builds on the baseline model provided by the lecturer. We wrote our own versions of the functions (finite differences, Laplacian and its inverse, Jacobian) and implemented the spectral model with the treatment of aliasing (2/3 rule, elliptical or rectangular truncation). This notebook served for testing. |
-| `bve_experiments.ipynb` | Experiment notebook. It uses the models developed in `barovort.ipynb` to run the two experiments of the report. The way the models are called was optimised using AI, without changing our numerical implementation. |
+| `bve_experiments.ipynb` | Experiment notebook. It uses the models developed in `barovort.ipynb` to run the two experiments of the report. The way the models are called was optimised, without changing our numerical implementation. |
 | `figures/` | Figures produced by `bve_experiments.ipynb` and used in the report. |
 
 ---
 
 ### Models
 
-All models use the leapfrog scheme in time (forward Euler for the first step) and solve the equation for $\partial\psi/\partial t$ by inverting the Laplacian of the vorticity time tendency.
+All models use the leapfrog scheme in time (forward Euler for the first step) and solve the equation for $\partial\psi/\partial t$.
 
 | Model | | 
 |---|---|
